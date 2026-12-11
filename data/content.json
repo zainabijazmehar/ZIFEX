@@ -118,18 +118,7 @@
       ]
     }
   ],
-  "courses": [
-    {
-      "id": "hi-mxiysph7",
-      "summary": "hi",
-      "body": "",
-      "price": "",
-      "date": "",
-      "link": "",
-      "title": "hi",
-      "hidden": false
-    }
-  ],
+  "courses": [],
   "products": [],
   "blog": []
 }
